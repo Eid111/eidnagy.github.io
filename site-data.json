@@ -132,17 +132,6 @@
   },
   "videos": [
     {
-      "url": "https://youtu.be/Y4i9t8_u8aw",
-      "ar": [
-        "الصين لم تَعُد تصنع المنتجات… الصين تصنع العالم!",
-        ""
-      ],
-      "en": [
-        "China No Longer Makes Products… China Makes the World!",
-        ""
-      ]
-    },
-    {
       "url": "https://youtu.be/sNImz8FidFI",
       "ar": [
         "السد العالي.. إزاي مصر روّضت النيل؟ وبأي تمن؟",
@@ -151,6 +140,17 @@
       "en": [
         "The High Dam: How Did Egypt Tame the Nile, and at What Cost?",
         "The High Dam in Egypt… The story of building one of the largest engineering projects in modern history. How did Egypt manage to control the flooding of the Nile River and store its waters in Lake Nasser?  But was taming the Nile an entirely positive achievement? And what was the environmental and human cost that Egypt had to pay?  For thousands of years, the lives of Egyptians have been closely tied to the Nile River, its annual floods, its unpredictable changes, and the waters that shaped the fate of agriculture, the economy, and everyday life.  But in the 20th century, Egypt decided to transform its relationship with the river by building a massive project capable of storing water, regulating its use, and generating electricity."
+      ]
+    },
+    {
+      "url": "https://youtu.be/Y4i9t8_u8aw",
+      "ar": [
+        "الصين لم تَعُد تصنع المنتجات… الصين تصنع العالم!",
+        ""
+      ],
+      "en": [
+        "China No Longer Makes Products… China Makes the World!",
+        ""
       ]
     },
     {
